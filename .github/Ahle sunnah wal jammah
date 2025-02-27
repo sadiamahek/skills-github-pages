@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islamic Education & History</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        header {
+            background-color: #008000;
+            color: white;
+            padding: 20px;
+            font-size: 24px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+        footer {
+            margin-top: 20px;
+            background: #008000;
+            color: white;
+            padding: 10px;
+        }
+        nav {
+            background: #004d00;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header>Welcome to Islamic Education & History</header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#videos">Videos</a>
+        <a href="#articles">Articles</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="container" id="home">
+        <h2>About Islam</h2>
+        <p>Islam is a religion of peace, knowledge, and wisdom. It has a rich history and deep educational values.</p>
+    </div>
+    <div class="container" id="videos">
+        <h2>Educational Videos</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/example" frameborder="0" allowfullscreen></iframe>
+        <p><a href="https://www.youtube.com/channel/yourchannel" target="_blank">More Videos</a></p>
+    </div>
+    <div class="container" id="articles">
+        <h2>Islamic Articles</h2>
+        <p><a href="#">The History of Islam</a></p>
+        <p><a href="#">Importance of Quran & Hadith</a></p>
+    </div>
+    <div class="container" id="downloads">
+        <h2>Download Islamic Books</h2>
+        <p><a href="https://example.com/book1.pdf" target="_blank">Download Book 1 (PDF)</a></p>
+        <p><a href="https://example.com/book2.pdf" target="_blank">Download Book 2 (PDF)</a></p>
+    </div>
+    <div class="container" id="about">
+        <h2>About Us</h2>
+        <p>We aim to provide authentic information about Islamic history and education to help people understand the religion better.</p>
+    </div>
+    <div class="container" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: admin@islamiceducation.com</p>
+        <p>Phone: +123456789</p>
+    </div>
+    <footer>&copy; 2025 Islamic Education & History | Contact: admin@islamiceducation.com</footer>
+</body>
+</html>
